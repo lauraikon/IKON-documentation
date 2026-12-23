@@ -27,7 +27,11 @@ IKON assigns colors and shapes to parts of speech. Each icon is contained in a c
 - Orange → Adverbs  
 - Green → Conjunctions and prepositions  
 - Gray → Pronouns / indefinite elements  
-- Plural → Overlapping three borders  
+- Plural → Overlapping three borders
+
+<img width="427" height="212" alt="image" src="https://github.com/user-attachments/assets/4a232280-6195-43df-bff2-707113d66b64" />
+
+
 
 <div style="border:1px solid #ccc; padding:10px; border-radius:6px; background:#f9f9f9;">
   <strong> :question: Question:</strong> Why are borders useful?
